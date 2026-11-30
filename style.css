@@ -97,7 +97,7 @@ figcaption{font-size:.93rem;padding:10px 0;color:#d7e1cc;border-bottom:1px solid
 .results-list li::marker{color:var(--accent)}
 .lesson-list li{border-top:1px solid #10271d35;padding:17px 4px;font-size:clamp(1.1rem,2vw,1.8rem);font-weight:750;letter-spacing:-.04em}
 .lesson-list li:last-child{border-bottom:1px solid #10271d35}
-.closing .backdrop{object-position:center 31%;filter:saturate(.58)}
+.closing .backdrop{object-position:76% 77%;filter:saturate(.72)}
 .closing::before{background:linear-gradient(90deg,#07130df2,#07130d85),linear-gradient(0deg,#07130de0,transparent)}
 .closing .display{font-size:clamp(2.15rem,6.65vw,7.3rem);margin-bottom:28px}
 .closing p:not(.eyebrow){max-width:690px}
