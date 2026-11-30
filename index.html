@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="mn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#07130D">
+<meta name="description" content="СЭЗИС-ийн нийгмийн дадлага. Богд уулын орчны хог хаягдлыг цэвэрлэх сайн дурын үйл ажиллагаа.">
+<title>Байгалиа хамтдаа хамгаалъя · СЭЗИС</title>
+<link rel="preload" as="image" href="assets/images/team.webp">
+<link rel="stylesheet" href="style.css">
+<script defer src="assets/vendor/gsap.min.js"></script>
+<script defer src="assets/vendor/ScrollTrigger.min.js"></script>
+<script defer src="script.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Үндсэн хэсэг рүү</a>
+<div class="progress" aria-hidden="true"></div>
+<header class="topbar">
+  <a href="#intro" class="brand"><svg width="42" height="36" viewBox="0 0 42 36" fill="none" aria-hidden="true"><path d="M2 27 14 8l7 11 5-8 14 16H2Z" stroke="currentColor" stroke-width="1.4"/><path d="m10 15 4 3 4-3M22 17l4 3 4-4M8 32h26" stroke="currentColor" stroke-width="1.4"/></svg><span>БОГД УУЛ<small>НИЙГМИЙН ДАДЛАГА</small></span></a>
+  <div class="top-actions">
+  <details class="menu"><summary>Агуулга</summary><nav aria-label="Танилцуулгын агуулга">
+    <a href="#intro">01 · Нүүр</a><a href="#context">02 · Дадлагын үндэслэл</a><a href="#goals">03 · Зорилго, зорилт</a><a href="#plan">04 · Үйл ажиллагааны төлөвлөгөө</a><a href="#field">05 · Үйл ажиллагааны явц</a><a href="#team">06 · Багийн хамтын ажиллагаа</a><a href="#results">07 · Үйл ажиллагааны үр дүн</a><a href="#lessons">08 · Сургамж, ач холбогдол</a><a href="#conclusion">09 · Дүгнэлт</a>
+  </nav></details>
+  <button id="fullscreen" title="Бүтэн дэлгэц" hidden aria-pressed="false"><svg width="17" height="17" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M7 3H3v4m10-4h4v4M3 13v4h4m10-4v4h-4" stroke="currentColor" stroke-width="1.5"/></svg><span>Бүтэн дэлгэц</span></button>
+  <span id="screen-status" role="status"></span>
+  </div>
+</header>
+<main id="main">
+<section id="intro" class="panel hero" aria-labelledby="intro-title">
+  <img class="backdrop" src="assets/images/team.webp" alt="" fetchpriority="high">
+  <div class="hero-content">
+    <p class="eyebrow hero-in"><i></i> СЭЗИС / НИЙГМИЙН ДАДЛАГА / 2026</p>
+    <h1 id="intro-title" class="display"><span class="hero-in">БАЙГАЛИА</span><span class="hero-in">ХАМТДАА</span><span class="hero-in accent">ХАМГААЛЪЯ.</span></h1>
+    <p class="hero-in subtitle">Богд уулын орчны хог хаягдлыг цэвэрлэх сайн дурын үйл ажиллагаа.</p>
+  </div>
+  <div class="hero-footer">
+    <a href="#context" class="scroll-link"><span aria-hidden="true">↓</span> Үргэлжлүүлэх</a>
+    <div class="credits"><small>БАГИЙН ГИШҮҮД</small>Батдорж · Очирхүү · Баярцэнгэл · Батмөнх</div>
+  </div>
+</section>
+<section id="context" class="panel light" aria-labelledby="context-title">
+ <div class="wrap split">
+  <div class="reveal"><p class="eyebrow"><b>02</b> / ҮНДЭСЛЭЛ</p><h2 id="context-title">Дадлагын<br>үндэслэл</h2>
+   <p>Богд уул нь иргэдийн амралт, чөлөөт цагаа өнгөрүүлдэг байгалийн бүс юм. Ил задгай хаясан хог хаягдал нь байгаль орчныг бохирдуулж, экологийн тэнцвэрт байдалд сөргөөр нөлөөлдөг.</p>
+   <p>Иймээс бид нийгмийн дадлагын хүрээнд Богд уулын орчны хог хаягдлыг цэвэрлэхээр сонгосон.</p>
+  </div>
+  <figure class="photo mask"><img src="assets/images/building.webp" alt="Богд уулын амралтын хэсгийн барилгын ойролцоо хог цуглуулж буй нь" loading="lazy" width="448" height="960"></figure>
+ </div>
+</section>
+<section id="goals" class="panel forest" aria-labelledby="goals-title">
+ <div class="wrap"><div class="reveal"><p class="eyebrow"><b>03</b> / ЗОРИЛГО</p><h2 id="goals-title">Зорилго, зорилт</h2>
+  <p class="lead">Байгаль орчны бохирдлыг бууруулахад хувь нэмэр оруулж, нийгмийн хариуцлагатай иргэн байх дадлыг төлөвшүүлэх.</p></div>
+  <ol class="goal-grid"><li class="reveal"><span>01</span>Байгаль орчныг цэвэрлэх</li><li class="reveal"><span>02</span>Нийгмийн хариуцлагыг нэмэгдүүлэх</li><li class="reveal"><span>03</span>Багаар ажиллах чадварыг хөгжүүлэх</li><li class="reveal"><span>04</span>Бусдад эерэг үлгэр дуурайл үзүүлэх</li></ol>
+ </div>
+</section>
+<section id="plan" class="panel light" aria-labelledby="plan-title">
+ <div class="wrap"><div class="reveal"><p class="eyebrow"><b>04</b> / ТӨЛӨВЛӨГӨӨ</p><h2 id="plan-title">Үйл ажиллагааны<br>төлөвлөгөө</h2></div>
+  <ol class="timeline">
+   <li class="reveal"><span>01</span>Цэвэрлэгээ хийх байршлыг сонгох</li><li class="reveal"><span>02</span>Хэрэглэгдэхүүн бэлтгэх</li><li class="reveal"><span>03</span>Багийн гишүүд ажлаа хуваарилах</li><li class="reveal"><span>04</span>Хог хаягдлыг цуглуулах</li><li class="reveal"><span>05</span>Үр дүнг баримтжуулах</li>
+  </ol>
+ </div>
+</section>
+<section id="field" class="panel field" aria-labelledby="field-title">
+ <div class="wrap"><div class="reveal"><p class="eyebrow"><b>05</b> / ЦЭВЭРЛЭГЭЭ</p><h2 id="field-title">Үйл ажиллагааны <br>явц</h2>
+  <p class="lead">Бид Богд уулын явган хүний зам, амралтын хэсэг, сандал болон барилга байгууламжийн ойр орчимд хуримтлагдсан хог хаягдлыг цэвэрлэсэн.</p></div>
+  <div class="gallery">
+   <figure><div class="photo mask"><img src="assets/images/trail.webp" alt="Цастай ойн замд хог түүж буй нь" loading="lazy" width="1170" height="1560"></div><figcaption>Явган замын цэвэрлэгээ</figcaption></figure>
+   <figure><div class="photo mask"><img src="assets/images/rest-area.webp" alt="Амралтын хэсгийн сандал доороос хог түүж буй нь" loading="lazy" width="1320" height="1760"></div><figcaption>Амралтын хэсгийн цэвэрлэгээ</figcaption></figure>
+   <figure><div class="photo mask"><img src="assets/images/collection.webp" alt="Цасан дунд цуглуулсан хогоо ууталж буй нь" loading="lazy" width="1320" height="1760"></div><figcaption>Хог хаягдал цуглуулах</figcaption></figure>
+   <figure><div class="photo mask"><img src="assets/images/together.webp" alt="Багийн хоёр гишүүн хамтран цэвэрлэгээ хийж буй нь" loading="lazy" width="448" height="960"></div><figcaption>Багийн хамтын ажиллагаа</figcaption></figure>
+  </div>
+ </div>
+</section>
+<section id="team" class="panel light" aria-labelledby="team-title">
+ <div class="wrap split team-split"><div class="reveal"><p class="eyebrow"><b>06</b> / БАГ</p><h2 id="team-title">Багийн хамтын ажиллагаа</h2>
+  <ul class="names"><li>БАТДОРЖ</li><li>ОЧИРХҮҮ</li><li>БАЯРЦЭНГЭЛ</li><li>БАТМӨНХ</li></ul>
+  <p>Багийн дөрвөн гишүүн цэвэрлэгээний ажилд оролцож, харилцан туслалцан ажилласан.</p></div>
+  <figure class="photo mask"><img src="assets/images/team.webp" alt="Цэвэрлэгээнд оролцсон дөрвөн гишүүний хамтын зураг" loading="lazy" width="960" height="720"></figure>
+ </div>
+</section>
+<section id="results" class="panel forest" aria-labelledby="results-title">
+ <div class="wrap split"><div class="reveal"><p class="eyebrow"><b>07</b> / ҮР ДҮН</p><h2 id="results-title">Үйл ажиллагааны үр дүн</h2>
+  <div class="metrics"><div><strong data-count="4" aria-hidden="true">04</strong><span aria-label="4 багийн гишүүн">Багийн гишүүн</span></div><div><strong data-count="1" aria-hidden="true">01</strong><span aria-label="1 сайн дурын үйл ажиллагаа">Сайн дурын үйл ажиллагаа</span></div></div>
+  <ul class="results-list"><li>Олон уут хог хаягдал цуглуулсан.</li><li>Амралтын хэсэг болон явган замын орчныг цэвэрлэсэн.</li><li>Байгаль хамгаалахад бодит хувь нэмэр оруулсан.</li></ul></div>
+  <figure class="photo mask"><img src="assets/images/results.webp" alt="Цэвэрлэгээгээр цуглуулсан хог хаягдал" loading="lazy" width="720" height="960"></figure>
+ </div>
+</section>
+<section id="lessons" class="panel light" aria-labelledby="lessons-title">
+ <div class="wrap split lessons"><div class="reveal"><p class="eyebrow"><b>08</b> / СУРГАМЖ</p><h2 id="lessons-title">Сургамж,<br>ач холбогдол</h2>
+ <p class="lead">Байгаль орчноо хамгаалах нь зөвхөн байгууллагын бус, хүн бүрийн үүрэг хариуцлага юм.</p></div>
+ <ul class="lesson-list"><li class="reveal">Нийгмийн хариуцлага</li><li class="reveal">Байгаль хамгаалах ухамсар</li><li class="reveal">Багийн хамтын ажиллагаа</li><li class="reveal">Хувь хүний зөв хандлага</li></ul></div>
+</section>
+<section id="conclusion" class="panel closing" aria-labelledby="conclusion-title">
+ <img class="backdrop" src="assets/images/trail.webp" alt="" loading="lazy">
+ <div class="wrap reveal"><p class="eyebrow"><b>09</b> / ДҮГНЭЛТ</p>
+ <h2 id="conclusion-title" class="display"><span>ЦЭВЭР БАЙГАЛЬ</span><span>БИДНИЙ ҮЙЛДЛЭЭС</span><span class="accent">ЭХЭЛНЭ.</span></h2>
+ <p>Нийгмийн дадлагын хүрээнд бид Богд уулын орчны хог хаягдлыг цэвэрлэж, байгаль хамгаалах үйлсэд хувь нэмрээ оруулсан. Энэхүү үйл ажиллагаа нь бидний нийгмийн хариуцлага, хамтын ажиллагаа, байгальд хандах зөв хандлагыг хөгжүүлэхэд ач холбогдолтой байлаа.</p>
+ <p class="thanks">Анхаарал хандуулсанд баярлалаа.</p>
+ <p class="university">Санхүү эдийн засгийн их сургууль · 2026</p></div>
+</section>
+</main>
+<nav class="chapter-controls" aria-label="Хэсэг шилжүүлэх" hidden>
+ <button id="prev" aria-label="Өмнөх хэсэг" title="Өмнөх хэсэг">‹</button>
+ <span id="chapter-index">01 / 09</span>
+ <button id="next" aria-label="Дараах хэсэг" title="Дараах хэсэг">›</button>
+</nav>
+</body>
+</html>
