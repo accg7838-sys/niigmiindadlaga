@@ -13,6 +13,11 @@
   const number = value => String(value).padStart(2, '0');
   let active = -1;
   let frame = 0;
+  let slideTransition;
+
+  motion.addEventListener('change', () => {
+    if (motion.matches) slideTransition?.cancel();
+  });
 
   function updateNavigation() {
     frame = 0;
@@ -22,6 +27,13 @@
     const marker = innerHeight * 0.35;
     const index = Math.max(0, panels.findLastIndex(panel => panel.getBoundingClientRect().top <= marker));
     if (index === active) return;
+    if (active >= 0 && !motion.matches && panels[index].animate) {
+      slideTransition?.cancel();
+      slideTransition = panels[index].animate(
+        [{ opacity: 0.76 }, { opacity: 1 }],
+        { duration: 360, easing: 'cubic-bezier(0.22, 1, 0.36, 1)' }
+      );
+    }
     active = index;
     indicator.textContent = number(active + 1) + ' / ' + number(panels.length);
     previous.disabled = active === 0;
@@ -97,10 +109,13 @@
   const animations = gsap.matchMedia();
 
   animations.add('(prefers-reduced-motion: no-preference)', () => {
-    gsap.from('.hero-in', { y: 20, opacity: 0, stagger: 0.09, duration: 0.76, ease: 'power3.out', clearProps: 'transform,opacity' });
+    gsap.from('.hero-in', { x: -48, opacity: 0, stagger: 0.11, duration: 0.76, ease: 'power3.out', clearProps: 'transform,opacity' });
     gsap.utils.toArray('.reveal, figcaption').forEach((element, index) => {
-      gsap.from(element, {
-        y: 24, opacity: 0, duration: 0.65, delay: index % 4 * 0.045, ease: 'power3.out',
+      const lines = element.matches('div') ? [...element.children] : [element];
+      gsap.from(lines, {
+        x: element.matches('figcaption, .lesson-list li') ? 24 : -32,
+        opacity: 0, duration: 0.65, stagger: 0.08, delay: index % 4 * 0.045,
+        ease: 'power3.out', clearProps: 'transform,opacity',
         scrollTrigger: { trigger: element, start: 'top 94%', once: true }
       });
     });
