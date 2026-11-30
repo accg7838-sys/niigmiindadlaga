@@ -35,7 +35,8 @@ button{background:none}
 .wrap{width:min(calc(100% - 2 * var(--side)),1320px);margin-inline:auto}
 .hero,.closing{overflow:hidden;background:#111f17}
 .backdrop{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}
-.hero .backdrop{object-position:center top;filter:saturate(.73)}
+.hero .backdrop{object-position:center 61%;filter:saturate(.83)}
+.hero-logo{position:absolute;right:var(--side);top:calc(var(--header) + 22px);width:clamp(58px,7vw,104px);height:auto;border-radius:10px}
 .hero::before,.closing::before{content:"";position:absolute;inset:0;z-index:-1}
 .hero::before{background:linear-gradient(90deg,#07130df7 0%,#07130de8 15%,#07130db0 40%,#07130d29 78%),linear-gradient(0deg,#07130df5 0%,transparent 35%,#07130d12 70%,#07130d38)}
 .hero::after,.closing::after{content:"";position:absolute;inset:0;pointer-events:none;z-index:-1;opacity:.17;background:url("assets/images/grain.png")}
@@ -120,8 +121,9 @@ figcaption{font-size:.93rem;padding:10px 0;color:#d7e1cc;border-bottom:1px solid
  .brand small{font-size:9px}
  .panel{padding:calc(var(--header) + 12px) 0 62px}
  .hero{padding:calc(var(--header) + 20px) 0 145px}
- .hero .backdrop{object-position:54% center}
- .hero::before{background:linear-gradient(90deg,#07130dd1,#07130d36),linear-gradient(0deg,#07130d 4%,transparent 75%)}
+ .hero .backdrop{object-position:54% 62%}
+ .hero-logo{top:calc(var(--header) + 9px);width:38px;border-radius:5px}
+ .hero::before{background:linear-gradient(90deg,#07130de0,#07130d60),linear-gradient(0deg,#07130d 4%,transparent 75%)}
  .hero-content{padding-bottom:0}
  .display{font-size:clamp(2.6rem,10.2vw,4.2rem)}
  .hero-footer{bottom:62px;flex-direction:column-reverse;gap:10px;padding:10px 0 0}
